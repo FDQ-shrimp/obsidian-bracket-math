@@ -1,0 +1,11 @@
+.bracket-math-editor {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  padding-block: 0.25em;
+  text-align: center;
+  cursor: text;
+}
+.bracket-math-editor mjx-container[display="true"] {
+  margin-block: 0.35em;
+}

@@ -1,0 +1,9 @@
+{
+  "id": "local-bracket-math",
+  "name": "方括号公式",
+  "version": "1.0.0",
+  "minAppVersion": "1.6.0",
+  "description": "在实时预览和阅读视图中显示独立成段的方括号 LaTeX 公式。",
+  "author": "Local",
+  "isDesktopOnly": false
+}
